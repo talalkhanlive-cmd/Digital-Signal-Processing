@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-This project uses MATLAB image processing to identify possible metal studs on tires. The program checks whether a tire is studded or non-studded by finding and counting small bright spots on its surface.
+This project uses MATLAB image processing to identify possible metal studs on tires. The program checks whether a tire is studded or non-studded by finding and counting small bright spots on its surface
 
 ## 2. Objective
 
