@@ -2,7 +2,7 @@ Objective
 This project combines image denoising, intensity enhancement, edge extraction, and two-dimensional Fourier filtering into one reproducible DSP workflow. The demonstration uses a photograph of a coffee cup and related objects, provided as sample_image.jpg.
 
 Input and problem
-The goal is to make image structures easier to inspect while reducing isolated pixel fluctuations and exploring how smoothing affects fine details. The included photograph is a sample image, not a photograph taken by the student. Source: the coffee sample image distributed with scikit-image. To use a personal photograph instead, replace sample_image.jpg with your own JPEG under the same filename.
+The goal is to make image structures easier to inspect while reducing isolated pixel fluctuations and exploring how smoothing affects fine details. The included photograph is a sample image, not a photograph taken by the student. Source: the coffee sample image distributed with scikit-image. To use a personal photograph instead, replace sample_image.jpg with your own JPEG under the same filename
 
 Processing pipeline
 1. Convert to grayscale
