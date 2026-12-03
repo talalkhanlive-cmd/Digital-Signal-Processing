@@ -3,7 +3,7 @@ Selected option
 Option C — Compare edge detectors. MATLAB sample image: cameraman.tif. The sample image is loaded from the MATLAB installation and is not uploaded to GitHub.
 
 Research question
-How do different smoothing settings affect edge detection on clean and Gaussian-noisy versions of an image?
+How do different smoothing settings affect edge detection on clean and Gaussian-noisy versions of an image
 
 Procedure and settings
 The MATLAB Live Script uses cameraman.tif and generates a noisy version with rng(42); In = imnoise(I,'gaussian',0,0.01);. Three methods are applied to both images, without manually setting detector thresholds:
