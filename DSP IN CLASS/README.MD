@@ -1,6 +1,6 @@
 Image Processing Fundamentals – In-Class Exercises
 Objective
-Investigate image quantization, sampling, degradation, enhancement, noise reduction, edge detection and segmentation using MATLAB and Image Processing Toolbox. Six separate sections are included in exercises.m for conversion into the required executed Live Script exercises.mlx.
+Investigate image quantization, sampling, degradation, enhancement, noise reduction, edge detection and segmentation using MATLAB and Image Processing Toolbox. Six separate sections are included in exercises.m for conversion into the required executed Live Script exercises.mlx
 
 Source images and reproducibility
 The experiments use MATLAB sample images cameraman.tif, pout.tif and coins.png. Do not upload these sample images. Noise is reproducible using rng(42). This project was prepared for MATLAB R2026b; verify your actual version with ver.
